@@ -1,0 +1,109 @@
+.product-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 260px;
+  overflow: hidden;
+  border-radius: 12px;
+  border: 1px solid #262626;
+  background-color: rgba(23, 23, 23, 0.5);
+  transition: border-color 0.2s;
+}
+
+.product-card:hover {
+  border-color: #2563eb;
+}
+
+.product-card--featured {
+  grid-column: span 2;
+  grid-row: span 2;
+  min-height: 420px;
+}
+
+@media (max-width: 768px) {
+  .product-card--featured {
+    grid-column: span 1;
+    grid-row: span 1;
+    min-height: 300px;
+  }
+}
+
+.product-card-img-wrapper {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  overflow: hidden;
+}
+
+.product-card-img {
+  width: 200px;
+  height: 200px;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.product-card--featured .product-card-img {
+  width: 260px;
+  height: 260px;
+}
+
+.product-card:hover .product-card-img {
+  transform: scale(1.05);
+}
+
+.product-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 16px;
+}
+
+.product-pill {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 6px 6px 16px;
+  border-radius: 9999px;
+  border: 1px solid #262626;
+  background-color: rgba(10, 10, 10, 0.9);
+  backdrop-filter: blur(8px);
+}
+
+.product-name {
+  font-size: 12px;
+  font-weight: 500;
+  color: #ffffff;
+}
+
+.product-price-tag {
+  padding: 4px 12px;
+  border-radius: 9999px;
+  background-color: #2563eb;
+  font-size: 12px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.product-add-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+  border-radius: 9999px;
+  border: 1px solid #404040;
+  background-color: #171717;
+  color: #ffffff;
+  cursor: pointer;
+  transition: background-color 0.2s, border-color 0.2s;
+}
+
+.product-add-btn:hover {
+  border-color: #3b82f6;
+  background-color: #2563eb;
+}

@@ -1,0 +1,13 @@
+.orders-card {
+  padding: 24px;
+  border-radius: 12px;
+  border: 1px solid #262626;
+  background-color: rgba(23, 23, 23, 0.4);
+  font-size: 14px;
+  color: #d4d4d4;
+}
+
+.status-paid {
+  font-weight: 600;
+  color: #34d399;
+}
